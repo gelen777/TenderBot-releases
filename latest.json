@@ -1,15 +1,15 @@
 {
-  "version": "1.29.6",
-  "date": "17.12.2026 11:18",
-  "notes": "1.29.6: обновление на телефоне ставится системным установщиком",
+  "version": "1.29.7",
+  "date": "17.12.2026 11:31",
+  "notes": "1.29.7: Бикотендер на телефоне, ожидание сайтов, понятный журнал",
   "exe": {
-    "name": "TenderBot_Update_1.29.6.exe",
-    "size": 626254,
-    "sha256": "20fd5d8530aba6c790e19ee72ef8f8a8dfaf18ca83048b2f15a0a59195cf6cf3"
+    "name": "TenderBot_Update_1.29.7.exe",
+    "size": 626390,
+    "sha256": "d78ee16d9ed0c9a6ffff1586c630d69bd0d396c891069ed673ec03d36dd244a2"
   },
   "apk": {
-    "name": "TenderBot_1.29.6.apk",
-    "size": 136110,
-    "sha256": "b0c988300fbfccf4a5b076801e1c0c73afbfad4d2acc9641eb301f71c829ddb7"
+    "name": "TenderBot_1.29.7.apk",
+    "size": 140206,
+    "sha256": "3825939c019c21abdcd5676bf5845de55d6a3f9a1c9c8f55e20a123ce797c375"
   }
 }
