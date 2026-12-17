@@ -1,15 +1,15 @@
 {
-  "version": "1.29.3",
-  "date": "17.12.2026 10:41",
-  "notes": "1.29.3: настройки и журнал ошибок в приложении на телефоне",
+  "version": "1.29.4",
+  "date": "17.12.2026 11:06",
+  "notes": "1.29.4: программа видит все открытые тендеры",
   "exe": {
-    "name": "TenderBot_Update_1.29.3.exe",
-    "size": 624513,
-    "sha256": "3105fd7727e32a0d3f85118c3a14dde250580875eb5415bf3e3c554808506009"
+    "name": "TenderBot_Update_1.29.4.exe",
+    "size": 624985,
+    "sha256": "2350a1fd58671fe3ed0ba34eb31e62f62e191645a911c6e831a61d53afa32830"
   },
   "apk": {
-    "name": "TenderBot_1.29.3.apk",
+    "name": "TenderBot_1.29.4.apk",
     "size": 136110,
-    "sha256": "5a87d6ab572329df939d2dea99a9847aacb656418bb533cac0373c8832cec88b"
+    "sha256": "bde8cc467f55f17a8b00d377c63b7c8b2a7bdca789f928a40e3b9e323cd1372b"
   }
 }
