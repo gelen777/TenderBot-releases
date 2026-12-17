@@ -1,15 +1,15 @@
 {
-  "version": "1.30.0",
-  "date": "17.12.2026 12:48",
-  "notes": "1.30.0: обновлённый интерфейс программы на ПК",
+  "version": "1.30.1",
+  "date": "17.12.2026 12:58",
+  "notes": "1.30.1: пакет собирается, даже если файл открыт в Word; вход на медленные сайты",
   "exe": {
-    "name": "TenderBot_Update_1.30.0.exe",
-    "size": 630476,
-    "sha256": "1616516de35da2f76e7bcb253723fd5d51e5d00c7d4ae2a4b8c1db3ffed2aed7"
+    "name": "TenderBot_Update_1.30.1.exe",
+    "size": 630754,
+    "sha256": "6d39e2016c120f6362acf5747f357cf76dab34522ef66744b9849b2da803a807"
   },
   "apk": {
-    "name": "TenderBot_1.30.0.apk",
+    "name": "TenderBot_1.30.1.apk",
     "size": 144302,
-    "sha256": "f9fd4632e3301fe60d8ccad97e04536a6aa31f9f4a080c7d540bdd82c34f62fb"
+    "sha256": "8b2ded7bb6c0ce7d6e5ec3af606d3076982713a002d2cc14fd4a58a44859979e"
   }
 }
