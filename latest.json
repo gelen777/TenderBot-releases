@@ -1,15 +1,15 @@
 {
-  "version": "1.29.1",
-  "date": "17.12.2026 10:20",
-  "notes": "Аккаунт на телефоне: войдите тем же логином — телефон и компьютер найдут друг друга сами, без QR-кода.",
+  "version": "1.29.2",
+  "date": "17.12.2026 10:31",
+  "notes": "1.29.2: новый интерфейс приложения на телефоне",
   "exe": {
-    "name": "TenderBot_Update_1.29.1.exe",
-    "size": 624485,
-    "sha256": "220a3628d8c48ded34c460ce10a2f8e171a768cbc2439966007053f8ac1ee550"
+    "name": "TenderBot_Update_1.29.2.exe",
+    "size": 624453,
+    "sha256": "56cb18f02b77a8bb756e73184b06e8915d500d2d750668abaea99ed80cfd63ce"
   },
   "apk": {
-    "name": "TenderBot_1.29.1.apk",
-    "size": 123822,
-    "sha256": "8545f0ec0f9016e4f97dfb84e36f8886eba1d01df43572e276fde00b31cd5de6"
+    "name": "TenderBot_1.29.2.apk",
+    "size": 127918,
+    "sha256": "faef150af625fce18b4ff0dbceedf1e4441901e6f2c10b78a3ed3ae577131ef8"
   }
 }
