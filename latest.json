@@ -1,15 +1,15 @@
 {
-  "version": "1.29.10",
-  "date": "17.12.2026 12:42",
-  "notes": "1.29.10: обновление на телефоне через стандартный установщик, Tenders.kg ждём дольше",
+  "version": "1.30.0",
+  "date": "17.12.2026 12:48",
+  "notes": "1.30.0: обновлённый интерфейс программы на ПК",
   "exe": {
-    "name": "TenderBot_Update_1.29.10.exe",
-    "size": 626611,
-    "sha256": "4ad41c00dfb83ae90bf5057b29cc7c649b1e947a88d46e9f5b861027015b8043"
+    "name": "TenderBot_Update_1.30.0.exe",
+    "size": 630476,
+    "sha256": "1616516de35da2f76e7bcb253723fd5d51e5d00c7d4ae2a4b8c1db3ffed2aed7"
   },
   "apk": {
-    "name": "TenderBot_1.29.10.apk",
+    "name": "TenderBot_1.30.0.apk",
     "size": 144302,
-    "sha256": "2b6fc0af6e9ee7eb4f66d26d38ac6bef3946f6326aea47bc29c0bdbcf7ddbb92"
+    "sha256": "f9fd4632e3301fe60d8ccad97e04536a6aa31f9f4a080c7d540bdd82c34f62fb"
   }
 }
