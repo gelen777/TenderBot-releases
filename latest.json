@@ -1,15 +1,15 @@
 {
-  "version": "1.31.1",
-  "date": "17.12.2026 19:42",
-  "notes": "1.31.1: телефон — поиск на сайтах не падает после потери связи",
+  "version": "1.32.0",
+  "date": "17.12.2026 20:13",
+  "notes": "Сертификаты портала: файл portal_roots.crt (сборка обновления не берёт .pem)",
   "exe": {
-    "name": "TenderBot_Update_1.31.1.exe",
-    "size": 635261,
-    "sha256": "dac73afcfb74e2c1407d8d1ac0bc3aa94a75343388d7bc417a4af229e73c0bcc"
+    "name": "TenderBot_Update_1.32.0.exe",
+    "size": 650300,
+    "sha256": "e12b630ca71aa17319751ac93cb9416af95f52b71bd5089af6d9ec24b80fa7c4"
   },
   "apk": {
-    "name": "TenderBot_1.31.1.apk",
+    "name": "TenderBot_1.32.0.apk",
     "size": 144302,
-    "sha256": "2e886694a909a3219ae9ae911688ae3a46b578f3c9fcd9d47d82f9a39dd3f4bb"
+    "sha256": "907a69a8f773622af6e34580c9d7285effdde8690da2ba27caef794fb0f66804"
   }
 }
