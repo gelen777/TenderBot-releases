@@ -1,15 +1,15 @@
 {
-  "version": "1.32.0",
-  "date": "17.12.2026 20:13",
-  "notes": "Сертификаты портала: файл portal_roots.crt (сборка обновления не берёт .pem)",
+  "version": "1.32.1",
+  "date": "17.12.2026 20:23",
+  "notes": "1.32.1: обновление в один клик (телефон и ПК), обновить ПК с телефона, анализ на телефоне",
   "exe": {
-    "name": "TenderBot_Update_1.32.0.exe",
-    "size": 650300,
-    "sha256": "e12b630ca71aa17319751ac93cb9416af95f52b71bd5089af6d9ec24b80fa7c4"
+    "name": "TenderBot_Update_1.32.1.exe",
+    "size": 650533,
+    "sha256": "e9c336e1f76648855b446e977ef4a50d5bb2749e98fce02c259e6ab9fded85cc"
   },
   "apk": {
-    "name": "TenderBot_1.32.0.apk",
-    "size": 144302,
-    "sha256": "907a69a8f773622af6e34580c9d7285effdde8690da2ba27caef794fb0f66804"
+    "name": "TenderBot_1.32.1.apk",
+    "size": 148398,
+    "sha256": "b881e092d0780511202c61e4fa495023041434e38799cff1bcf7f00f9d8bf252"
   }
 }
