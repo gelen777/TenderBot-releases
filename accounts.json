@@ -1,0 +1,12 @@
+{
+ "accounts": [
+  {
+   "id": "c780c210465d806eadd26159099b30d0",
+   "salt": "d9ec2239e438743487c322a581fde3c2",
+   "iter": 200000,
+   "hash": "053dd2709a47d3aeeb3e66fd51a41cbbf369710d1e6d3bcbe9be6d8152db1e9b"
+  }
+ ],
+ "issued": 1797479315,
+ "sig": "G2Pjn4+ZcQu1zCNwkqA2RxV3//8czFAOhSH1juajIQA3+87zG7WRbVHdANSVBkcprl/dp/NvegflG/V8eVNBqryHjtjmKgcNY52vwzw3nuGZ7YUylYgMXWxBZabef+Suvy6yB7u+O0S8yF0p56x2dFxRkKmRjxM4XetxtO52TWiQYsTd2vPk6VY7IECD7KQLWoWWsTzOdIWJCp6LSHHvRuSH2Ss3VT15lGoEekw/wEZ3PS+7BPayaYVGicqtzicssdpI1LV2eS2UCzPu79QSzYOji7paVCisCA4xbjAWX2opyqyOfjCsnSVsci5W5l8JNRmESVOVZ24eITGLu6ejqQ=="
+}
