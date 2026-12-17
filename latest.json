@@ -1,15 +1,15 @@
 {
-  "version": "1.29.4",
-  "date": "17.12.2026 11:06",
-  "notes": "1.29.4: программа видит все открытые тендеры",
+  "version": "1.29.5",
+  "date": "17.12.2026 11:13",
+  "notes": "1.29.5: программа сама входит на сайты перед поиском",
   "exe": {
-    "name": "TenderBot_Update_1.29.4.exe",
-    "size": 624985,
-    "sha256": "2350a1fd58671fe3ed0ba34eb31e62f62e191645a911c6e831a61d53afa32830"
+    "name": "TenderBot_Update_1.29.5.exe",
+    "size": 626356,
+    "sha256": "f1eb16bdec00ddd8fcb55daeaf0d2db2ce61ef663d6b0b0ed1e047e81bd9de5d"
   },
   "apk": {
-    "name": "TenderBot_1.29.4.apk",
+    "name": "TenderBot_1.29.5.apk",
     "size": 136110,
-    "sha256": "bde8cc467f55f17a8b00d377c63b7c8b2a7bdca789f928a40e3b9e323cd1372b"
+    "sha256": "faf2c45b0789c2e57204abaf9fa8b1bf2a64d2382587d26ff4c90ceb32e5fb74"
   }
 }
