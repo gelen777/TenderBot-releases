@@ -1,15 +1,15 @@
 {
-  "version": "1.28.8",
-  "date": "30.11.2026 16:31",
-  "notes": "Добавлен сайт Бикотендер (bicotender.ru) — только закупки Кыргызстана, на компьютере и телефоне.",
+  "version": "1.29.0",
+  "date": "17.12.2026 10:03",
+  "notes": "Вход по аккаунту; новый вид поиска: карточки, «Найден по», фильтры по сроку и области, наборы фильтров; журнал ошибок.",
   "exe": {
-    "name": "TenderBot_Update_1.28.8.exe",
-    "size": 682100,
-    "sha256": "c893a42af6a7708bb29162d6605f8b3c0f0aeb98644eb1baa48a7b228da684fa"
+    "name": "TenderBot_Update_1.29.0.exe",
+    "size": 623676,
+    "sha256": "c33f4cec71badd5edf98bf89e7f901ab4d55b86618e6895b3fc81194c01dfb02"
   },
   "apk": {
-    "name": "TenderBot_1.28.8.apk",
+    "name": "TenderBot_1.29.0.apk",
     "size": 115630,
-    "sha256": "a4659b06f0e52f3cbd86ea6d1ead5af5e3609e1625f998382344094bccc896e4"
+    "sha256": "6ef7e50f30074f062a0d538ffb20297c6c2a31e96f4372fd22b81e4b8d8e5593"
   }
 }
