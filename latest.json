@@ -1,15 +1,15 @@
 {
-  "version": "1.32.2",
-  "date": "17.12.2026 20:34",
-  "notes": "1.32.2: телефонный вид программы компьютера (вход с телефона через интернет) снова аккуратный",
+  "version": "1.33.0",
+  "date": "17.12.2026 20:52",
+  "notes": "1.33.0: новый интерфейс телефона — один вид с компьютером и без",
   "exe": {
-    "name": "TenderBot_Update_1.32.2.exe",
-    "size": 650823,
-    "sha256": "6a99acc2f80c020bcbf86dacdddf1ad8809f1fe728c441a4cc539886f8ead1a2"
+    "name": "TenderBot_Update_1.33.0.exe",
+    "size": 650979,
+    "sha256": "17213f7b6b0e8257eee466b5291464e9aadd0bbd1a847a0491358514fb045f5d"
   },
   "apk": {
-    "name": "TenderBot_1.32.2.apk",
-    "size": 148398,
-    "sha256": "bb8f1d5dd786b2f7e0c684a0f91d069dc922012639b006df3eb761b249fcafd3"
+    "name": "TenderBot_1.33.0.apk",
+    "size": 152494,
+    "sha256": "6bff0659762fb86b57dfc9665a806473f9b07a6a5154f91896c31738d93facd6"
   }
 }
