@@ -1,15 +1,15 @@
 {
-  "version": "1.30.1",
-  "date": "17.12.2026 12:58",
-  "notes": "1.30.1: пакет собирается, даже если файл открыт в Word; вход на медленные сайты",
+  "version": "1.31.0",
+  "date": "17.12.2026 18:10",
+  "notes": "1.31.0: MCP — Claude может пользоваться TenderBot",
   "exe": {
-    "name": "TenderBot_Update_1.30.1.exe",
-    "size": 630754,
-    "sha256": "6d39e2016c120f6362acf5747f357cf76dab34522ef66744b9849b2da803a807"
+    "name": "TenderBot_Update_1.31.0.exe",
+    "size": 635226,
+    "sha256": "af08dd92e0edb4574499ac9755ca20da24e1ad5149589c928679585c61d545dd"
   },
   "apk": {
-    "name": "TenderBot_1.30.1.apk",
+    "name": "TenderBot_1.31.0.apk",
     "size": 144302,
-    "sha256": "8b2ded7bb6c0ce7d6e5ec3af606d3076982713a002d2cc14fd4a58a44859979e"
+    "sha256": "169c72f8203c6a85d38df6e2b9a8e1a23d3a85e400d86cf69f3b21ee44566142"
   }
 }
