@@ -1,15 +1,15 @@
 {
-  "version": "1.31.0",
-  "date": "17.12.2026 18:10",
-  "notes": "1.31.0: MCP — Claude может пользоваться TenderBot",
+  "version": "1.31.1",
+  "date": "17.12.2026 19:42",
+  "notes": "1.31.1: телефон — поиск на сайтах не падает после потери связи",
   "exe": {
-    "name": "TenderBot_Update_1.31.0.exe",
-    "size": 635226,
-    "sha256": "af08dd92e0edb4574499ac9755ca20da24e1ad5149589c928679585c61d545dd"
+    "name": "TenderBot_Update_1.31.1.exe",
+    "size": 635261,
+    "sha256": "dac73afcfb74e2c1407d8d1ac0bc3aa94a75343388d7bc417a4af229e73c0bcc"
   },
   "apk": {
-    "name": "TenderBot_1.31.0.apk",
+    "name": "TenderBot_1.31.1.apk",
     "size": 144302,
-    "sha256": "169c72f8203c6a85d38df6e2b9a8e1a23d3a85e400d86cf69f3b21ee44566142"
+    "sha256": "2e886694a909a3219ae9ae911688ae3a46b578f3c9fcd9d47d82f9a39dd3f4bb"
   }
 }
