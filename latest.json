@@ -1,15 +1,15 @@
 {
-  "version": "1.33.0",
-  "date": "17.12.2026 20:52",
-  "notes": "1.33.0: новый интерфейс телефона — один вид с компьютером и без",
+  "version": "1.33.1",
+  "date": "17.12.2026 21:09",
+  "notes": "1.33.1: анализ и цена по каждому лоту",
   "exe": {
-    "name": "TenderBot_Update_1.33.0.exe",
-    "size": 650979,
-    "sha256": "17213f7b6b0e8257eee466b5291464e9aadd0bbd1a847a0491358514fb045f5d"
+    "name": "TenderBot_Update_1.33.1.exe",
+    "size": 651169,
+    "sha256": "44197813dfc46919b477689338b1a489ed6a6c0a5829a55acdb829a77405eeaf"
   },
   "apk": {
-    "name": "TenderBot_1.33.0.apk",
+    "name": "TenderBot_1.33.1.apk",
     "size": 152494,
-    "sha256": "6bff0659762fb86b57dfc9665a806473f9b07a6a5154f91896c31738d93facd6"
+    "sha256": "e9777aa4c20cc1c30f06a099444b762f23a91218bf0160ddbdbcb2a689e8e3fd"
   }
 }
