@@ -1,15 +1,15 @@
 {
-  "version": "1.29.8",
-  "date": "17.12.2026 11:47",
-  "notes": "1.29.8: телефон ищет компьютер в фоне, журнал файлом, зеркало обновлений",
+  "version": "1.29.9",
+  "date": "17.12.2026 11:51",
+  "notes": "1.29.9: телефон хранит найденное и ищет только новое",
   "exe": {
-    "name": "TenderBot_Update_1.29.8.exe",
-    "size": 626566,
-    "sha256": "e4ff4c79c68597bf6ffa6d08d89209233277bc7423a4244311d9dc2ecc856f6a"
+    "name": "TenderBot_Update_1.29.9.exe",
+    "size": 626663,
+    "sha256": "e054467dd581d616b69921e508e5e6da256ef23a89fffed9006a58128441fbab"
   },
   "apk": {
-    "name": "TenderBot_1.29.8.apk",
+    "name": "TenderBot_1.29.9.apk",
     "size": 140206,
-    "sha256": "d700089ad9a0c9bc240abb01f3534b5937cff1b7ec8c553c03282f065f7221a0"
+    "sha256": "a8f39c81995c1cc18f8f891aa9c2c0ac62baaaf05b8b1a3ec735ff9170aea651"
   }
 }
