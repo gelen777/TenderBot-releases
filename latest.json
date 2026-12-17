@@ -1,15 +1,15 @@
 {
-  "version": "1.29.7",
-  "date": "17.12.2026 11:31",
-  "notes": "1.29.7: Бикотендер на телефоне, ожидание сайтов, понятный журнал",
+  "version": "1.29.8",
+  "date": "17.12.2026 11:47",
+  "notes": "1.29.8: телефон ищет компьютер в фоне, журнал файлом, зеркало обновлений",
   "exe": {
-    "name": "TenderBot_Update_1.29.7.exe",
-    "size": 626390,
-    "sha256": "d78ee16d9ed0c9a6ffff1586c630d69bd0d396c891069ed673ec03d36dd244a2"
+    "name": "TenderBot_Update_1.29.8.exe",
+    "size": 626566,
+    "sha256": "e4ff4c79c68597bf6ffa6d08d89209233277bc7423a4244311d9dc2ecc856f6a"
   },
   "apk": {
-    "name": "TenderBot_1.29.7.apk",
+    "name": "TenderBot_1.29.8.apk",
     "size": 140206,
-    "sha256": "3825939c019c21abdcd5676bf5845de55d6a3f9a1c9c8f55e20a123ce797c375"
+    "sha256": "d700089ad9a0c9bc240abb01f3534b5937cff1b7ec8c553c03282f065f7221a0"
   }
 }
