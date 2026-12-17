@@ -1,15 +1,15 @@
 {
-  "version": "1.29.5",
-  "date": "17.12.2026 11:13",
-  "notes": "1.29.5: программа сама входит на сайты перед поиском",
+  "version": "1.29.6",
+  "date": "17.12.2026 11:18",
+  "notes": "1.29.6: обновление на телефоне ставится системным установщиком",
   "exe": {
-    "name": "TenderBot_Update_1.29.5.exe",
-    "size": 626356,
-    "sha256": "f1eb16bdec00ddd8fcb55daeaf0d2db2ce61ef663d6b0b0ed1e047e81bd9de5d"
+    "name": "TenderBot_Update_1.29.6.exe",
+    "size": 626254,
+    "sha256": "20fd5d8530aba6c790e19ee72ef8f8a8dfaf18ca83048b2f15a0a59195cf6cf3"
   },
   "apk": {
-    "name": "TenderBot_1.29.5.apk",
+    "name": "TenderBot_1.29.6.apk",
     "size": 136110,
-    "sha256": "faf2c45b0789c2e57204abaf9fa8b1bf2a64d2382587d26ff4c90ceb32e5fb74"
+    "sha256": "b0c988300fbfccf4a5b076801e1c0c73afbfad4d2acc9641eb301f71c829ddb7"
   }
 }
