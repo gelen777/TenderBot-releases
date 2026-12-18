@@ -1,15 +1,15 @@
 {
-  "version": "1.33.3",
-  "date": "18.12.2026 06:29",
-  "notes": "1.33.3: лоты и условия для объявлений Госзакупок/Муниципальных на телефоне; анализ из «Пакетов»",
+  "version": "1.33.4",
+  "date": "18.12.2026 06:40",
+  "notes": "1.33.4: поиск телефона — найденное компьютером сразу, Госзакупки/Муниципальные без пустых страниц",
   "exe": {
-    "name": "TenderBot_Update_1.33.3.exe",
-    "size": 651627,
-    "sha256": "46a39d4c1251cc52ea232fd362cd1c90d9a274d6d7ef8c5f5daec146942f1a24"
+    "name": "TenderBot_Update_1.33.4.exe",
+    "size": 651734,
+    "sha256": "784e88eb9bfa3dce67a0e79c76a291fbe5f766fc6d8a758a1dcb22a949f258aa"
   },
   "apk": {
-    "name": "TenderBot_1.33.3.apk",
+    "name": "TenderBot_1.33.4.apk",
     "size": 152494,
-    "sha256": "bc4c9c9f3120bae0d031bbabd17d9881f7f0b3715a113a02f5ae63b07eb56a8e"
+    "sha256": "0ba7ea072bbd79a0ebcb0b6e133752d0fd7ba69645229f44c189481a5eb0bfb8"
   }
 }
