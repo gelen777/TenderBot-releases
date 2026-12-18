@@ -1,15 +1,15 @@
 {
-  "version": "1.35.0",
-  "date": "18.12.2026 09:41",
-  "notes": "1.35.0: Рынок и точность — сверка анализа после вскрытия, отчёт за месяц/год, база цен участников",
+  "version": "1.35.1",
+  "date": "18.12.2026 10:11",
+  "notes": "1.35.1: исправлена сборка (помощник тёмной темы в MainActivity)",
   "exe": {
-    "name": "TenderBot_Update_1.35.0.exe",
-    "size": 660178,
-    "sha256": "6492f6395dd5ea8d602908b04067f81cefbeffd0031599659984134b3281a8c7"
+    "name": "TenderBot_Update_1.35.1.exe",
+    "size": 660323,
+    "sha256": "168906a0998b11d4211d8ec85f499524ffb62098346e2785ea14feb014638d3d"
   },
   "apk": {
-    "name": "TenderBot_1.35.0.apk",
+    "name": "TenderBot_1.35.1.apk",
     "size": 160686,
-    "sha256": "846478c3cc98ae793976f2a5e2b96081de76d41d86b3dbbddbf6823a0359abb2"
+    "sha256": "d9ad1f92798831e8fac7a47dfd7eea8ccb68dce3bcce37aa902000b809290881"
   }
 }
