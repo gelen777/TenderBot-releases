@@ -1,15 +1,15 @@
 {
-  "version": "1.35.5",
-  "date": "18.12.2026 16:02",
-  "notes": "1.35.5: госзакупки — запасной поиск через компьютер; Tenders.kg — заново заходит гостем, если сайт попросил вход",
+  "version": "1.36.0",
+  "date": "18.12.2026 16:14",
+  "notes": "1.36.0: контакты участников в анализе — телефон, WhatsApp, почта, адрес из открытых реестров поставщиков",
   "exe": {
-    "name": "TenderBot_Update_1.35.5.exe",
-    "size": 661274,
-    "sha256": "e18b6fc62950274c3e0046a3d82ec8030f77ddd16fb493f1920f58077d28cac1"
+    "name": "TenderBot_Update_1.36.0.exe",
+    "size": 664218,
+    "sha256": "318facc0fdadd0068993cadebfcfc0964617b14ec99f59f93f5d17f3f9546489"
   },
   "apk": {
-    "name": "TenderBot_1.35.5.apk",
+    "name": "TenderBot_1.36.0.apk",
     "size": 160686,
-    "sha256": "35f1604e18fe1ab785b25c7b7d42c7ec08e18172b17cd5a13b4a65c496815392"
+    "sha256": "ab92db43cd4c4b466dc77bdfff437bba2885b4dc0e9eee69feffc0c6f0da4a4b"
   }
 }
