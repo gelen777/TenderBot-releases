@@ -1,15 +1,15 @@
 {
-  "version": "1.36.0",
-  "date": "18.12.2026 16:14",
-  "notes": "1.36.0: контакты участников в анализе — телефон, WhatsApp, почта, адрес из открытых реестров поставщиков",
+  "version": "1.36.1",
+  "date": "18.12.2026 17:07",
+  "notes": "1.36.1: госзакупки на телефоне — очистка убирает перенесённый вход, поиск через компьютер фоном с опросом",
   "exe": {
-    "name": "TenderBot_Update_1.36.0.exe",
-    "size": 664218,
-    "sha256": "318facc0fdadd0068993cadebfcfc0964617b14ec99f59f93f5d17f3f9546489"
+    "name": "TenderBot_Update_1.36.1.exe",
+    "size": 664444,
+    "sha256": "4a3fc28e394396bfe69228cc356113d8436fb9d1584aab018418e797f667dcfd"
   },
   "apk": {
-    "name": "TenderBot_1.36.0.apk",
-    "size": 160686,
-    "sha256": "ab92db43cd4c4b466dc77bdfff437bba2885b4dc0e9eee69feffc0c6f0da4a4b"
+    "name": "TenderBot_1.36.1.apk",
+    "size": 164782,
+    "sha256": "fda013467126af23c0c077358db01229c478aa05b44a60bdc9226865690480cd"
   }
 }
