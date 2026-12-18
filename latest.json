@@ -1,15 +1,15 @@
 {
-  "version": "1.35.3",
-  "date": "18.12.2026 10:24",
-  "notes": "1.35.3: файлы объявления скачиваются по нажатию (без перехода на сайт и «Unauthorized»)",
+  "version": "1.35.4",
+  "date": "18.12.2026 11:46",
+  "notes": "1.35.4: поиск на госзакупках — распознаёт сбой сайта, 3 попытки, понятное сообщение",
   "exe": {
-    "name": "TenderBot_Update_1.35.3.exe",
-    "size": 660541,
-    "sha256": "f3681a4b93471114a84bcd41e08fe2a4913deb0d1242557b0d237283a3aac03e"
+    "name": "TenderBot_Update_1.35.4.exe",
+    "size": 660337,
+    "sha256": "b41ee864edc29f07b4ebbe988247300648911cf97c6ac0c501cf3cff925bc1a1"
   },
   "apk": {
-    "name": "TenderBot_1.35.3.apk",
+    "name": "TenderBot_1.35.4.apk",
     "size": 160686,
-    "sha256": "822d283fc071dd3610559375355a5d5cd3f47356abfeec0f4bed48a59fbe2f1e"
+    "sha256": "7c4b95635d226d0c1841d536300d6ee02eae3d1347bd52d3de558b492506a2af"
   }
 }
