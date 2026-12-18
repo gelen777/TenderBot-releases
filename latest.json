@@ -1,15 +1,15 @@
 {
-  "version": "1.33.5",
-  "date": "18.12.2026 07:04",
-  "notes": "1.33.5: таблицы на телефоне не ломают текст по буквам",
+  "version": "1.33.6",
+  "date": "18.12.2026 07:56",
+  "notes": "1.33.6: поиск телефона на Госзакупках — ждём полной загрузки, повтор с очисткой кэша и кук, подробности в журнале",
   "exe": {
-    "name": "TenderBot_Update_1.33.5.exe",
-    "size": 651667,
-    "sha256": "1217e6206edbdd74ebc046d27eecf62384059dcd7d47b8ce0c2c1670d4eca142"
+    "name": "TenderBot_Update_1.33.6.exe",
+    "size": 651604,
+    "sha256": "a032b296f15066c2a6f517b3aac6f5cf2626a03b09a86514cde1c8110ef94d51"
   },
   "apk": {
-    "name": "TenderBot_1.33.5.apk",
-    "size": 152494,
-    "sha256": "22d7276ad7e1c8b68882e6b46bf466c0751a12a133028ba6ad062700eafb9eac"
+    "name": "TenderBot_1.33.6.apk",
+    "size": 156590,
+    "sha256": "a9e1319e5d10d70d54e6fb0f572efd739a03657290466d2f373c783acd0da52f"
   }
 }
