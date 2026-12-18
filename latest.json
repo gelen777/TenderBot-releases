@@ -1,15 +1,15 @@
 {
-  "version": "1.33.4",
-  "date": "18.12.2026 06:40",
-  "notes": "1.33.4: поиск телефона — найденное компьютером сразу, Госзакупки/Муниципальные без пустых страниц",
+  "version": "1.33.5",
+  "date": "18.12.2026 07:04",
+  "notes": "1.33.5: таблицы на телефоне не ломают текст по буквам",
   "exe": {
-    "name": "TenderBot_Update_1.33.4.exe",
-    "size": 651734,
-    "sha256": "784e88eb9bfa3dce67a0e79c76a291fbe5f766fc6d8a758a1dcb22a949f258aa"
+    "name": "TenderBot_Update_1.33.5.exe",
+    "size": 651667,
+    "sha256": "1217e6206edbdd74ebc046d27eecf62384059dcd7d47b8ce0c2c1670d4eca142"
   },
   "apk": {
-    "name": "TenderBot_1.33.4.apk",
+    "name": "TenderBot_1.33.5.apk",
     "size": 152494,
-    "sha256": "0ba7ea072bbd79a0ebcb0b6e133752d0fd7ba69645229f44c189481a5eb0bfb8"
+    "sha256": "22d7276ad7e1c8b68882e6b46bf466c0751a12a133028ba6ad062700eafb9eac"
   }
 }
