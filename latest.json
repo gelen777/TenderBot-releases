@@ -1,15 +1,15 @@
 {
-  "version": "1.39.0",
-  "date": "19.12.2026 22:10",
-  "notes": "1.39.0: товары по группам — стройматериалы, канцтовары, хозтовары…",
+  "version": "1.40.0",
+  "date": "19.12.2026 22:39",
+  "notes": "1.40.0: виды товара, марки и модели, страны — по каждому участнику",
   "exe": {
-    "name": "TenderBot_Update_1.39.0.exe",
-    "size": 681614,
-    "sha256": "1e46d20eaaa4ee72f7be0a93f8ddcadb1528c7bf4c6fbcca30ef02930a02c094"
+    "name": "TenderBot_Update_1.40.0.exe",
+    "size": 684163,
+    "sha256": "0e3e225a000e31be7ff828437c808256a260869f5afbf5c5fba07b17074da6e9"
   },
   "apk": {
-    "name": "TenderBot_1.39.0.apk",
+    "name": "TenderBot_1.40.0.apk",
     "size": 168878,
-    "sha256": "9cd6199f63a9cf768c4c3b3ef4c725597b3213d2e6f44bcda492d1e3d31e6dd4"
+    "sha256": "f492a25a9ba115d148dafde26d6f8b6e5e08399eca2528c03e4d665765ae99e4"
   }
 }
