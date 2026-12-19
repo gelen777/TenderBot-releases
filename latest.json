@@ -1,15 +1,15 @@
 {
-  "version": "1.37.0",
-  "date": "19.12.2026 06:59",
-  "notes": "1.37.0: Tenders.kg — программа скачивает и читает файлы объявления",
+  "version": "1.37.1",
+  "date": "19.12.2026 10:43",
+  "notes": "1.37.1: ГОКЗ у тендеров Госзакупок КР, найденных телефоном",
   "exe": {
-    "name": "TenderBot_Update_1.37.0.exe",
-    "size": 668132,
-    "sha256": "93e5a59aea69da4164f6f67a0543b821dd0c12498bf5d49a58eb31b39bbbcdb8"
+    "name": "TenderBot_Update_1.37.1.exe",
+    "size": 668186,
+    "sha256": "720418389cb26fb379f6fa6eac786b508be8971d28c75dff836843aedd0048cb"
   },
   "apk": {
-    "name": "TenderBot_1.37.0.apk",
+    "name": "TenderBot_1.37.1.apk",
     "size": 164782,
-    "sha256": "5312fbc79edd8f8ba7aeeb0157b3bbb90c1db05163f39a0e2f1f08f4acb8e227"
+    "sha256": "5f17384dd8a2f3631412e1bcf2c8352faf4f5699b63712385578cdf549fed781"
   }
 }
