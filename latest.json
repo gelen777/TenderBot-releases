@@ -1,15 +1,15 @@
 {
-  "version": "1.36.1",
-  "date": "18.12.2026 17:07",
-  "notes": "1.36.1: госзакупки на телефоне — очистка убирает перенесённый вход, поиск через компьютер фоном с опросом",
+  "version": "1.37.0",
+  "date": "19.12.2026 06:59",
+  "notes": "1.37.0: Tenders.kg — программа скачивает и читает файлы объявления",
   "exe": {
-    "name": "TenderBot_Update_1.36.1.exe",
-    "size": 664444,
-    "sha256": "4a3fc28e394396bfe69228cc356113d8436fb9d1584aab018418e797f667dcfd"
+    "name": "TenderBot_Update_1.37.0.exe",
+    "size": 668132,
+    "sha256": "93e5a59aea69da4164f6f67a0543b821dd0c12498bf5d49a58eb31b39bbbcdb8"
   },
   "apk": {
-    "name": "TenderBot_1.36.1.apk",
+    "name": "TenderBot_1.37.0.apk",
     "size": 164782,
-    "sha256": "fda013467126af23c0c077358db01229c478aa05b44a60bdc9226865690480cd"
+    "sha256": "5312fbc79edd8f8ba7aeeb0157b3bbb90c1db05163f39a0e2f1f08f4acb8e227"
   }
 }
