@@ -1,15 +1,15 @@
 {
-  "version": "1.37.1",
-  "date": "19.12.2026 10:43",
-  "notes": "1.37.1: ГОКЗ у тендеров Госзакупок КР, найденных телефоном",
+  "version": "1.38.0",
+  "date": "19.12.2026 21:32",
+  "notes": "1.38.0: постоянный анализ рынка по товарам",
   "exe": {
-    "name": "TenderBot_Update_1.37.1.exe",
-    "size": 668186,
-    "sha256": "720418389cb26fb379f6fa6eac786b508be8971d28c75dff836843aedd0048cb"
+    "name": "TenderBot_Update_1.38.0.exe",
+    "size": 679324,
+    "sha256": "e72f07671bb07fd50ebf3d138194b4f0f23cd02e95889746b95e9ff8a363678e"
   },
   "apk": {
-    "name": "TenderBot_1.37.1.apk",
-    "size": 164782,
-    "sha256": "5f17384dd8a2f3631412e1bcf2c8352faf4f5699b63712385578cdf549fed781"
+    "name": "TenderBot_1.38.0.apk",
+    "size": 168878,
+    "sha256": "d31dd1e456246e4f8a3f33a2c784a941574eb1d7818d7fc56c89fe3f7c0897b8"
   }
 }
