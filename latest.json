@@ -1,15 +1,15 @@
 {
-  "version": "1.38.1",
-  "date": "19.12.2026 21:49",
-  "notes": "1.38.1: телефон открывает «Товары» — адреса базы рынка разрешены",
+  "version": "1.39.0",
+  "date": "19.12.2026 22:10",
+  "notes": "1.39.0: товары по группам — стройматериалы, канцтовары, хозтовары…",
   "exe": {
-    "name": "TenderBot_Update_1.38.1.exe",
-    "size": 679406,
-    "sha256": "027633a610490431954abf0316401473a64484275bb82369f6e7f2585040f9f7"
+    "name": "TenderBot_Update_1.39.0.exe",
+    "size": 681614,
+    "sha256": "1e46d20eaaa4ee72f7be0a93f8ddcadb1528c7bf4c6fbcca30ef02930a02c094"
   },
   "apk": {
-    "name": "TenderBot_1.38.1.apk",
+    "name": "TenderBot_1.39.0.apk",
     "size": 168878,
-    "sha256": "dafa153337fc976f7613711a91e1a686d7f8be5e1c38f09f6b7656e7325777b9"
+    "sha256": "9cd6199f63a9cf768c4c3b3ef4c725597b3213d2e6f44bcda492d1e3d31e6dd4"
   }
 }
