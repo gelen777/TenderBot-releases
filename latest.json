@@ -1,15 +1,15 @@
 {
-  "version": "1.41.0",
-  "date": "20.12.2026 07:29",
-  "notes": "1.41.0: карточки участника и заказчика; «Назад» на телефоне — на шаг назад",
+  "version": "1.42.0",
+  "date": "20.12.2026 08:01",
+  "notes": "1.42.0: всё хранится на компьютере, сайты проверяются в фоне",
   "exe": {
-    "name": "TenderBot_Update_1.41.0.exe",
-    "size": 688789,
-    "sha256": "fe342b9f5e73611b71bc6888c841a314dc23fa4f6331767027817bafeabb1fa8"
+    "name": "TenderBot_Update_1.42.0.exe",
+    "size": 692024,
+    "sha256": "af1fff6f215efdad946a525b1f6fdd8fe0d9cd08fc67718dcc0d0ef787a09a0b"
   },
   "apk": {
-    "name": "TenderBot_1.41.0.apk",
+    "name": "TenderBot_1.42.0.apk",
     "size": 168878,
-    "sha256": "8b782d45a47c476b187b5b169c8174064056eb62a288d719b879cc291a19c4fb"
+    "sha256": "3c83761a682aafdb809d54795b08ec649781604415d46d61285046ae7f38bbe4"
   }
 }
