@@ -1,15 +1,15 @@
 {
-  "version": "1.42.1",
-  "date": "20.12.2026 09:03",
-  "notes": "1.42.1: карточка участника — победы по тендерам, лоты в скобках",
+  "version": "1.43.0",
+  "date": "20.12.2026 10:04",
+  "notes": "1.43.0: «Мои товары» — прайсы, подбор к лотам, цена без минуса и маржа",
   "exe": {
-    "name": "TenderBot_Update_1.42.1.exe",
-    "size": 692352,
-    "sha256": "918d86f2ce4852a1b636c2db1550bd2e5a5d1d2d27716d216c31ff0bc8effe1d"
+    "name": "TenderBot_Update_1.43.0.exe",
+    "size": 704471,
+    "sha256": "34835ef0898cf13fbfd73adec33578580fbfc887ead2d378a513f908e7be1586"
   },
   "apk": {
-    "name": "TenderBot_1.42.1.apk",
-    "size": 168878,
-    "sha256": "ee29c6b836542a0bf7f62d62cacb85ad4dfbfbad18d07e92a4aea598d53b085b"
+    "name": "TenderBot_1.43.0.apk",
+    "size": 172974,
+    "sha256": "09e0693684f181859ee5883cfe638af43f3d831512a1d71f53c397e9ad3f1503"
   }
 }
