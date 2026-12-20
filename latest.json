@@ -1,15 +1,15 @@
 {
-  "version": "1.44.0",
-  "date": "20.12.2026 11:00",
-  "notes": "1.44.0: телефон хранит всё у себя и работает без связи с компьютером",
+  "version": "1.44.1",
+  "date": "20.12.2026 15:06",
+  "notes": "1.44.1: одно окно программы — после обновления старые окна закрываются",
   "exe": {
-    "name": "TenderBot_Update_1.44.0.exe",
-    "size": 704810,
-    "sha256": "d5613f9c1caa52392ef1faa651e94df71ec50ceced79207f3f2b048130554ccd"
+    "name": "TenderBot_Update_1.44.1.exe",
+    "size": 705234,
+    "sha256": "47919fada06982eed561869f876eeb92775701ee66f0e2191b13d5b795867ec2"
   },
   "apk": {
-    "name": "TenderBot_1.44.0.apk",
+    "name": "TenderBot_1.44.1.apk",
     "size": 177070,
-    "sha256": "bc14f3dbbddefe658607732a0cd461aeb93e93d6dbc8db6b02f72bf857fcd4d7"
+    "sha256": "1327e03cc056072ebc146f3f6302b706d42ddab8363de11fce6be2f39418a0e7"
   }
 }
