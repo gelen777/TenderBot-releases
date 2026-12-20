@@ -1,15 +1,15 @@
 {
-  "version": "1.43.1",
-  "date": "20.12.2026 10:19",
-  "notes": "1.43.1: «Мои товары» — файлы с телефона доходят до компьютера, старый Excel .xls",
+  "version": "1.44.0",
+  "date": "20.12.2026 11:00",
+  "notes": "1.44.0: телефон хранит всё у себя и работает без связи с компьютером",
   "exe": {
-    "name": "TenderBot_Update_1.43.1.exe",
-    "size": 704862,
-    "sha256": "77de4e58dc924b7def72bc5a7c55d83a089d532f10dcc1c82d83de3ad09282f7"
+    "name": "TenderBot_Update_1.44.0.exe",
+    "size": 704810,
+    "sha256": "d5613f9c1caa52392ef1faa651e94df71ec50ceced79207f3f2b048130554ccd"
   },
   "apk": {
-    "name": "TenderBot_1.43.1.apk",
+    "name": "TenderBot_1.44.0.apk",
     "size": 177070,
-    "sha256": "85fba4c0af3ab212494595ee59cbb501dbf68b451de046b77436ce371afb7352"
+    "sha256": "bc14f3dbbddefe658607732a0cd461aeb93e93d6dbc8db6b02f72bf857fcd4d7"
   }
 }
