@@ -1,15 +1,15 @@
 {
-  "version": "1.40.0",
-  "date": "19.12.2026 22:39",
-  "notes": "1.40.0: виды товара, марки и модели, страны — по каждому участнику",
+  "version": "1.41.0",
+  "date": "20.12.2026 07:29",
+  "notes": "1.41.0: карточки участника и заказчика; «Назад» на телефоне — на шаг назад",
   "exe": {
-    "name": "TenderBot_Update_1.40.0.exe",
-    "size": 684163,
-    "sha256": "0e3e225a000e31be7ff828437c808256a260869f5afbf5c5fba07b17074da6e9"
+    "name": "TenderBot_Update_1.41.0.exe",
+    "size": 688789,
+    "sha256": "fe342b9f5e73611b71bc6888c841a314dc23fa4f6331767027817bafeabb1fa8"
   },
   "apk": {
-    "name": "TenderBot_1.40.0.apk",
+    "name": "TenderBot_1.41.0.apk",
     "size": 168878,
-    "sha256": "f492a25a9ba115d148dafde26d6f8b6e5e08399eca2528c03e4d665765ae99e4"
+    "sha256": "8b782d45a47c476b187b5b169c8174064056eb62a288d719b879cc291a19c4fb"
   }
 }
