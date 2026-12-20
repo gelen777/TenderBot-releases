@@ -1,15 +1,15 @@
 {
-  "version": "1.42.0",
-  "date": "20.12.2026 08:01",
-  "notes": "1.42.0: всё хранится на компьютере, сайты проверяются в фоне",
+  "version": "1.42.1",
+  "date": "20.12.2026 09:03",
+  "notes": "1.42.1: карточка участника — победы по тендерам, лоты в скобках",
   "exe": {
-    "name": "TenderBot_Update_1.42.0.exe",
-    "size": 692024,
-    "sha256": "af1fff6f215efdad946a525b1f6fdd8fe0d9cd08fc67718dcc0d0ef787a09a0b"
+    "name": "TenderBot_Update_1.42.1.exe",
+    "size": 692352,
+    "sha256": "918d86f2ce4852a1b636c2db1550bd2e5a5d1d2d27716d216c31ff0bc8effe1d"
   },
   "apk": {
-    "name": "TenderBot_1.42.0.apk",
+    "name": "TenderBot_1.42.1.apk",
     "size": 168878,
-    "sha256": "3c83761a682aafdb809d54795b08ec649781604415d46d61285046ae7f38bbe4"
+    "sha256": "ee29c6b836542a0bf7f62d62cacb85ad4dfbfbad18d07e92a4aea598d53b085b"
   }
 }
