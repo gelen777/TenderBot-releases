@@ -1,15 +1,15 @@
 {
-  "version": "1.43.0",
-  "date": "20.12.2026 10:04",
-  "notes": "1.43.0: «Мои товары» — прайсы, подбор к лотам, цена без минуса и маржа",
+  "version": "1.43.1",
+  "date": "20.12.2026 10:19",
+  "notes": "1.43.1: «Мои товары» — файлы с телефона доходят до компьютера, старый Excel .xls",
   "exe": {
-    "name": "TenderBot_Update_1.43.0.exe",
-    "size": 704471,
-    "sha256": "34835ef0898cf13fbfd73adec33578580fbfc887ead2d378a513f908e7be1586"
+    "name": "TenderBot_Update_1.43.1.exe",
+    "size": 704862,
+    "sha256": "77de4e58dc924b7def72bc5a7c55d83a089d532f10dcc1c82d83de3ad09282f7"
   },
   "apk": {
-    "name": "TenderBot_1.43.0.apk",
-    "size": 172974,
-    "sha256": "09e0693684f181859ee5883cfe638af43f3d831512a1d71f53c397e9ad3f1503"
+    "name": "TenderBot_1.43.1.apk",
+    "size": 177070,
+    "sha256": "85fba4c0af3ab212494595ee59cbb501dbf68b451de046b77436ce371afb7352"
   }
 }
